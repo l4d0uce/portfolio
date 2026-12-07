@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Portfolio de Ladouce Njanjouo, étudiante en BTS SIO à l'EFREI Paris.">
+  <meta name="theme-color" content="#39231F">
+
+  <title>Ladouce Njanjouo — Portfolio</title>
+
+  <!-- Typographies -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <div class="nav__inner">
+
+      <a class="brand" href="#accueil" aria-label="Accueil">
+        <span class="brand__mark">LN.</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a class="nav__link is-active" href="#accueil">Accueil</a>
+        <a class="nav__link" href="#apropos">À propos</a>
+        <a class="nav__link" href="#competences">Compétences</a>
+        <a class="nav__link" href="#projets">Projets</a>
+        <a class="nav__link" href="#parcours">Parcours</a>
+        <a class="nav__link nav__cta" href="#contact">Contact ↗</a>
+      </nav>
+
+      <button class="nav__burger" type="button"
+        aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+
+    <!-- MENU MOBILE -->
+    <div class="nav__drawer">
+      <div class="nav__drawerInner">
+
+        <div class="nav__drawerTop">
+          <span class="nav__drawerTitle">Navigation</span>
+          <button class="nav__drawerClose" type="button" aria-label="Fermer">✕</button>
+        </div>
+
+        <div class="nav__drawerLinks">
+          <a class="nav__drawerLink" href="#accueil">Accueil</a>
+          <a class="nav__drawerLink" href="#apropos">À propos</a>
+          <a class="nav__drawerLink" href="#competences">Compétences</a>
+          <a class="nav__drawerLink" href="#projets">Projets</a>
+          <a class="nav__drawerLink" href="#parcours">Parcours</a>
+          <a class="nav__drawerLink nav__drawerCta" href="#contact">Contact ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main id="main">
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+
+      <div class="hero__bg"></div>
+
+      <div class="container hero__grid">
+
+        <div class="hero__content">
+
+          <div class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            BTS SIO · EFREI PARIS · ÉDITION 01
+          </div>
+
+          <p class="hero__overline">BONJOUR, JE SUIS</p>
+
+          <h1 class="hero__title">
+            LADOUCE
+            <span class="hero__surname">NJANJOUO<span>.</span></span>
+          </h1>
+
+          <p class="hero__tagline">
+            Curieuse par nature.
+            <em>Technologue par passion.</em>
+          </p>
+
+          <p class="hero__lead">
+            Je m'intéresse aux systèmes informatiques, au développement
+            et à la cybersécurité. J'aime apprendre, expérimenter
+            et transformer mes connaissances en réalisations concrètes.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projets">
+              Explorer mon univers <span>↗</span>
+            </a>
+
+            <a class="btn btn--secondary" href="#contact">
+              Me contacter <span>✉</span>
+            </a>
+          </div>
+
+          <div class="hero__meta">
+
+            <div class="metaCard">
+              <span class="metaCard__number">01</span>
+              <span class="metaCard__label">EXPLORER</span>
+              <strong>Comprendre les systèmes</strong>
+            </div>
+
+            <div class="metaCard">
+              <span class="metaCard__number">02</span>
+              <span class="metaCard__label">APPRENDRE</span>
+              <strong>Développer mes compétences</strong>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- PORTRAIT -->
+        <div class="hero__photoWrap">
+
+          <div class="photo__index">PORTRAIT · 001</div>
+
+          <div class="photoFrame">
+
+            <div class="photoFrame__decor"></div>
+
+            <img
+              class="photoFrame__img"
+              src="assets/images/profile-placeholder.jpeg"
+              alt="Portrait de Ladouce Njanjouo"
+            >
+
+            <div class="photoFrame__caption">
+              <span>01 / IDENTITÉ</span>
+              <span>LN.</span>
+            </div>
+
+          </div>
+
+          <div class="photo__stamp">
+            <span>CREATIVE</span>
+            <span>×</span>
+            <span>TECH</span>
+          </div>
+
+          <div class="photo__sideText">DIGITAL IDENTITY — 2026</div>
+
+        </div>
+
+      </div>
+
+      <div class="hero__bottom">
+        <span>SCROLL POUR DÉCOUVRIR</span>
+        <span class="scrollLine"></span>
+        <span>48° / DIGITAL WORLD</span>
+      </div>
+
+    </section>
+
+
+    <!-- À PROPOS -->
+    <section class="section about" id="apropos">
+
+      <div class="container">
+
+        <div class="section__top">
+          <span class="section__number">01 — À PROPOS</span>
+          <span class="section__line"></span>
+        </div>
+
+        <div class="about__grid">
+
+          <div>
+            <p class="section__eyebrow">DERRIÈRE L'ÉCRAN</p>
+
+            <h2 class="section__title">
+              Apprendre.
+              <em>Comprendre.</em>
+              Construire.
+            </h2>
+          </div>
+=
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- COMPÉTENCES -->
+    <section class="section skills" id="competences">
+
+      <div class="container">
+
+        <div class="section__top">
+          <span class="section__number">02 — COMPÉTENCES</span>
+          <span class="section__line"></span>
+        </div>
+
+        <p class="section__eyebrow">MON UNIVERS TECHNIQUE</p>
+
+        <h2 class="section__title">
+          Des connaissances en
+          <em>construction.</em>
+        </h2>
+
+        <p class="section__intro">
+          Les domaines que j'explore et les compétences
+          que je développe durant ma formation.
+        </p>
+
+        <div class="skills__grid">
+
+          <article class="skillCard">
+            <span class="skillCard__index">01 / SYSTEM</span>
+            <div class="skillCard__icon">⌘</div>
+            <h3>Systèmes & réseaux</h3>
+            <p>
+              Découverte des systèmes d'exploitation,
+              des environnements informatiques et des réseaux.
+            </p>
+            <span class="skillCard__tag">INFRASTRUCTURE</span>
+          </article>
+
+          <article class="skillCard skillCard--highlight">
+            <span class="skillCard__index">02 / SECURITY</span>
+            <div class="skillCard__icon">◇</div>
+            <h3>Cybersécurité</h3>
+            <p>
+              Sensibilisation à la sécurité informatique,
+              aux risques et à la protection des données.
+            </p>
+            <span class="skillCard__tag">PROTECTION</span>
+          </article>
+
+          <article class="skillCard">
+            <span class="skillCard__index">03 / DEVELOPMENT</span>
+            <div class="skillCard__icon">〈/〉</div>
+            <h3>Développement web</h3>
+            <p>
+              Apprentissage de la création de pages web,
+              de leur structure et de leur mise en forme.
+            </p>
+            <span class="skillCard__tag">WEB DESIGN</span>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJETS -->
+    <section class="section projects" id="projets">
+
+      <div class="container">
+
+        <div class="section__top">
+          <span class="section__number">03 — PROJETS</span>
+          <span class="section__line"></span>
+        </div>
+
+        <p class="section__eyebrow">CE QUE JE CONSTRUIS</p>
+
+        <div class="projects__heading">
+          <h2 class="section__title">
+            De la théorie
+            <em>à la pratique.</em>
+          </h2>
+
+          <p>
+            Des travaux et expérimentations réalisés
+            dans le cadre de ma formation.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="projectCard">
+            <div class="projectCard__visual projectCard__visual--one">
+              <span>PROJECT 001</span>
+              <strong>01</strong>
+            </div>
+            <div class="projectCard__info">
+              <div>
+                <span class="projectCard__category">WEB · HTML · CSS</span>
+                <h3>Mon portfolio personnel</h3>
+              </div>
+              <span class="projectCard__arrow">↗</span>
+            </div>
+            <p>
+              Conception et intégration de mon identité numérique.
+            </p>
+          </article>
+
+          <article class="projectCard">
+            <div class="projectCard__visual projectCard__visual--two">
+              <span>PROJECT 002</span>
+              <strong>02</strong>
+            </div>
+            <div class="projectCard__info">
+              <div>
+                <span class="projectCard__category">SYSTÈMES · BTS SIO</span>
+                <h3>Travaux informatiques</h3>
+              </div>
+              <span class="projectCard__arrow">↗</span>
+            </div>
+            <p>
+              Emplacement réservé à un travail réalisé en formation.
+            </p>
+          </article>
+
+          <article class="projectCard">
+            <div class="projectCard__visual projectCard__visual--three">
+              <span>PROJECT 003</span>
+              <strong>03</strong>
+            </div>
+            <div class="projectCard__info">
+              <div>
+                <span class="projectCard__category">CYBERSÉCURITÉ</span>
+                <h3>Études de cas</h3>
+              </div>
+              <span class="projectCard__arrow">↗</span>
+            </div>
+            <p>
+              Emplacement réservé à tes futurs travaux de sécurité.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PARCOURS -->
+    <section class="section journey" id="parcours">
+
+      <div class="container">
+
+        <div class="section__top">
+          <span class="section__number">04 — PARCOURS</span>
+          <span class="section__line"></span>
+        </div>
+
+        <p class="section__eyebrow">MON ÉVOLUTION</p>
+
+        <h2 class="section__title">
+          Chaque étape
+          <em>compte.</em>
+        </h2>
+
+        <div class="timeline">
+
+          <div class="timeline__item">
+            <span class="timeline__date">2026 — EN COURS</span>
+            <div>
+              <h3>BTS Services Informatiques aux Organisations</h3>
+              <p>EFREI Paris · Première année</p>
+              <span>Développement, systèmes, réseaux et cybersécurité.</span>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__date">À COMPLÉTER</span>
+            <div>
+              <h3>Formation précédente</h3>
+              <p>Ajoute ici ton établissement et ton diplôme.</p>
+              <span>Ton parcours avant le BTS.</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+
+      <div class="container">
+
+        div class="section__top">
+        
+          <span class="section__number">05 — CONTACT</span>
+          <span class="section__line"></span>
+
+        <div class="contact__box">
+
+          <span class="section__eyebrow">05 — CONTACT</span>
+
+          <h2>
+            Et si on
+            <em>échangeait ?</em>
+          </h2>
+
+          <p>
+            Un projet, une opportunité de stage ou simplement
+            envie de discuter de technologie ?
+            Je serais ravie d'échanger avec vous.
+          </p>
+
+          <a class="btn btn--primary" href="#contact">
+            Entrer en contact ↗
+          </a>
+
+          <div class="contact__signature">
+            LADOUCE NJANJOUO · PORTFOLIO 2026
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="brand" href="#accueil">
+        <span class="brand__mark">LN.</span>
+      </a>
+
+      <p>Conçu avec curiosité et passion.</p>
+
+      <a href="#accueil">RETOUR EN HAUT ↑</a>
+    </div>
+  </footer>
+
+
+  <!-- RETOUR EN HAUT -->
+  <button class="toTop" type="button" aria-label="Retour en haut">
+    ↑
+  </button>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    const burger = document.querySelector('.nav__burger');
+    const drawer = document.querySelector('.nav__drawer');
+    const closeBtn = document.querySelector('.nav__drawerClose');
+    const body = document.body;
+
+    function openDrawer() {
+      drawer.classList.add('nav__drawer--open');
+      burger.setAttribute('aria-expanded', 'true');
+      body.classList.add('noScroll');
+    }
+
+    function closeDrawer() {
+      drawer.classList.remove('nav__drawer--open');
+      burger.setAttribute('aria-expanded', 'false');
+      body.classList.remove('noScroll');
+    }
+
+    burger.addEventListener('click', () => {
+      const isOpen = drawer.classList.contains('nav__drawer--open');
+      if (isOpen) closeDrawer();
+      else openDrawer();
+    });
+    
+
+    closeBtn.addEventListener('click', closeDrawer);
+
+    drawer.addEventListener('click', (event) => {
+      if (event.target === drawer) closeDrawer();
+    });
+
+    document.querySelectorAll('.nav__drawerLink').forEach(link => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeDrawer();
+    });
+
+    const toTop = document.querySelector('.toTop');
+
+    window.addEventListener('scroll', () => {
+      toTop.classList.toggle('toTop--show', window.scrollY > 450);
+    });
+
+    toTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Navigation active au défilement
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav__link');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.toggle(
+              'is-active',
+              link.getAttribute('href') === '#' + entry.target.id
+            );
+          });
+        }
+      });
+    }, { threshold: 0.35 });
+
+    sections.forEach(section => observer.observe(section));
+
+  </script>
+
+</body>
+</html>
